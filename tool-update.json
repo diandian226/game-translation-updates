@@ -1,11 +1,11 @@
 {
-  "package_name": "cn.fmg.patcher",
-  "version_code": 33,
-  "version_name": "0.33 阿斯基塔的生长药剂",
-  "size": 46838191,
-  "sha256": "526b2a3d8968afddb9a2030c07fd77d42f7c59a85a3523390d26536a2717d588",
-  "apk_url": "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.33/Game-Translator-0.33.apk",
-  "mandatory": false,
-  "minimum_version_code": 26,
-  "notes": "新增《阿斯基塔的生长药剂 / Growth Potions》（1.1 构建 1755891202）独立选项，支持导入官方原版 APK 并下载中文补丁（HY 初译 + Qwen 润色），生成独立中文版。请先更新工具，再导入原包生成和安装中文版。"
+    "mandatory":  false,
+    "minimum_version_code":  26,
+    "version_code":  34,
+    "size":  46846609,
+    "notes":  "新增《吉娜健身房 / Gina\u0027s Gym》（0.7.0.6 构建 1795397182）独立选项，支持导入官方原版 APK 并下载中文补丁（含剧情单位修正、图字与主菜单动态按钮），生成独立共存中文版。由于官方原包约 4.08 GB，合成时请预留至少 9 GB 可用空间并保持工具在前台。",
+    "package_name":  "cn.fmg.patcher",
+    "sha256":  "11d42b50c776d03db3e02c2df7f131be722079f9a238938f96b17f8cafe624d0",
+    "apk_url":  "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.34/Game-Translator-0.34.apk",
+    "version_name":  "0.34 吉娜健身房"
 }
