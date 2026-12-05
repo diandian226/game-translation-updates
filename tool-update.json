@@ -1,11 +1,11 @@
 {
-    "mandatory":  false,
+    "mandatory":  true,
     "minimum_version_code":  26,
-    "version_code":  34,
-    "size":  46846609,
-    "notes":  "新增《吉娜健身房 / Gina\u0027s Gym》（0.7.0.6 构建 1795397182）独立选项，支持导入官方原版 APK 并下载中文补丁（含剧情单位修正、图字与主菜单动态按钮），生成独立共存中文版。由于官方原包约 4.08 GB，合成时请预留至少 9 GB 可用空间并保持工具在前台。",
+    "version_code":  35,
+    "size":  46850705,
+    "notes":  "全面重写内置使用教程并优化界面：新增 8 步大白话界面框选引导（涵盖找 .apk 文件、导入方式、GitHub 加速提示、更新补丁与工具、提交汉化申请及导出问题报告），右上角“使用教程”升级为双入口并新增 9 条“常见问题速查”；更新后将自动展示一遍新版引导，下载后覆盖安装即可，无需卸载旧版。",
     "package_name":  "cn.fmg.patcher",
-    "sha256":  "11d42b50c776d03db3e02c2df7f131be722079f9a238938f96b17f8cafe624d0",
-    "apk_url":  "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.34/Game-Translator-0.34.apk",
-    "version_name":  "0.34 吉娜健身房"
+    "sha256":  "752071d659f60aa623abc66fbb394014904c668b035b7791ef27766144f7f25a",
+    "apk_url":  "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.35/Game-Translator-0.35.apk",
+    "version_name":  "0.35 教程与界面优化"
 }
