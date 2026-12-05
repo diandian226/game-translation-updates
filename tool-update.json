@@ -1,11 +1,11 @@
 {
     "mandatory":  true,
     "minimum_version_code":  26,
-    "version_code":  36,
-    "size":  46850705,
-    "notes":  "全面重写内置使用教程并优化界面：新增 8 步大白话界面框选引导（涵盖找 .apk 文件、导入方式、GitHub 加速提示、更新补丁与工具、提交汉化申请及导出问题报告），右上角“使用教程”升级为双入口并新增 9 条“常见问题速查”；更新后首次打开将强制完整看一遍新版引导（不可跳过），下载后覆盖安装即可，无需卸载旧版。",
+    "version_code":  37,
+    "size":  46854801,
+    "notes":  "包含全新 8 步强制新手引导（不可跳过）、9 条常见问题速查与界面视觉优化，并在公告下方新增“点击下载资源”入口。下载后覆盖安装即可，无需卸载旧版。",
     "package_name":  "cn.fmg.patcher",
-    "sha256":  "6f08bb6287d08957a039a5f60eb2896d9737707422261a9934b1e65cdcd57ce5",
-    "apk_url":  "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.36/Game-Translator-0.36.apk",
-    "version_name":  "0.36 教程与界面优化"
+    "sha256":  "2d1450e4e629b45866e1cfebbd32e12900dab48e9285829248a1d2506ca2c002",
+    "apk_url":  "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.37/Game-Translator-0.37.apk",
+    "version_name":  "0.37 教程与体验优化"
 }
