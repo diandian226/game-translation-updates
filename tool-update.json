@@ -1,11 +1,11 @@
 {
-    "mandatory": true,
-    "minimum_version_code": 26,
-    "version_code": 39,
-    "size": 46859144,
-    "notes": "修复《超越进化 / Beyond Evolution》1.25 启动黑屏闪退与版本目录识别异常，同步工具内部协议版本号为 0.39，并内置《万物生长领域》0.3.4.2 / 0.4.6 多版本目录。",
-    "package_name": "cn.fmg.patcher",
-    "sha256": "be42323613b372aaf1fbb4cb08879d54790b62d7c47f45dccaec9f9a8efe3ab0",
-    "apk_url": "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.39/Game-Translator-0.39.apk",
-    "version_name": "0.39 修复超越进化识别+万物生长领域0.4.6"
+  "mandatory": true,
+  "minimum_version_code": 26,
+  "version_code": 40,
+  "size": 46863240,
+  "notes": "补丁引擎放行 assets/assets.sparsepck（Godot 4.7 稀疏包索引），是 1.25 一类新版本汉化补丁的必需能力。下载后覆盖安装即可，无需卸载旧版。",
+  "package_name": "cn.fmg.patcher",
+  "sha256": "417192ba1a70cb17f4d91b2e531210579eaf93befae6c272707dd62b875986d5",
+  "apk_url": "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.40/Game-Translator-0.40.apk",
+  "version_name": "0.40 补丁引擎兼容 sparsepck"
 }
