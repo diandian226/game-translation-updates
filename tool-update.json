@@ -6,6 +6,6 @@
   "notes": "补丁引擎放行 assets/assets.sparsepck（Godot 4.7 稀疏包索引），是 1.25 一类新版本汉化补丁的必需能力。下载后覆盖安装即可，无需卸载旧版。",
   "package_name": "cn.fmg.patcher",
   "sha256": "78c253d825042c916a63e23dcf341300025a7994776e8f4667a9a7f5279c348a",
-  "apk_url": "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.40/Game-Translator-0.40.apk",
+  "apk_url": "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.40/Game-Translator-0.40-r2.apk",
   "version_name": "0.40 补丁引擎兼容 sparsepck"
 }
