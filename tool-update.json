@@ -1,11 +1,11 @@
-﻿{
-    "mandatory":  true,
-    "minimum_version_code":  26,
-    "version_code":  41,
-    "size":  46871670,
-    "notes":  "新增《腐化空间（A Tainted Space v0.23）》汉化补丁入口（12款风格字体+设置界面简体中文选项）。请先更新工具，再导入官方原包生成中文版。",
-    "package_name":  "cn.fmg.patcher",
-    "sha256":  "3600ca33c63ea45f4eeec8f6a31b9786900d63a1808245c2011f876882e57a06",
-    "apk_url":  "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.41/Game-Translator-0.41.apk",
-    "version_name":  "0.41 新增腐化空间汉化"
+{
+    "mandatory": false,
+    "minimum_version_code": 26,
+    "version_code": 42,
+    "size": 46879862,
+    "notes": "内置多条国内加速线路，解决 GitHub 直连超时或下载极慢的问题：检查更新、公告、目录和下载都会自动切换可用线路；工具自身更新也支持多线程与断点续传。本版本为可选更新，覆盖安装即可，无需卸载旧版。",
+    "package_name": "cn.fmg.patcher",
+    "sha256": "9c5f192434501b946c1dc52bc0444f93d39c5a88b69c9463cd96a0580f89a19e",
+    "apk_url": "https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.42/Game-Translator-0.42.apk",
+    "version_name": "0.42 内置多线路加速"
 }
