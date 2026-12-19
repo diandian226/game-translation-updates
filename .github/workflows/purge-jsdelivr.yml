@@ -1,0 +1,31 @@
+name: Purge jsDelivr CDN cache
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'catalogs/**'
+      - 'tool-update.json'
+      - 'announcement.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Purge jsDelivr cache for repo update files
+        run: |
+          set -euo pipefail
+          REPO="${{ github.repository }}"
+          BRANCH="main"
+          paths=("tool-update.json" "announcement.txt")
+          for f in catalogs/*.json; do
+            [ -f "$f" ] && paths+=("$f")
+          done
+          for p in "${paths[@]}"; do
+            url="https://purge.jsdelivr.net/gh/${REPO}@${BRANCH}/${p}"
+            echo "Purging $url"
+            curl -fsS --retry 3 --max-time 20 "$url" || echo "WARN: failed to purge $p"
+            echo ""
+          done
