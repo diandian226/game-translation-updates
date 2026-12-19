@@ -24,9 +24,9 @@
 
 到 [Releases](https://github.com/diandian226/game-translation-updates/releases) 下载最新的 `Game-Translator-x.xx.apk` 并安装。
 
-当前最新版：**V0.28**（[直接下载](https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.28/Game-Translator-0.28.apk)）
+当前最新版：**V0.42**（[GitHub 下载](https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.42/Game-Translator-0.42.apk) · [加速下载 1](https://gh-proxy.org/https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.42/Game-Translator-0.42.apk) · [加速下载 2](https://gh-proxy.com/https://github.com/diandian226/game-translation-updates/releases/download/tool-v0.42/Game-Translator-0.42.apk)）
 
-已经装了旧版的话，在工具里点 **“检查工具新版本”**，下载后覆盖安装即可，原有数据会保留，不用卸载。很旧的版本没有这个按钮，请手动下载上面的 APK 覆盖安装。
+已经装了旧版的话，在工具里点 **“检查工具新版本”**，下载后覆盖安装即可，原有数据会保留，不用卸载。如果旧版直连 GitHub 超时无法自动更新，请先通过上面的加速链接手动下载 V0.42 覆盖安装一次；V0.42 起工具内置多条加速线路，检查更新与下载会自动切换。
 
 ## 使用方法
 
